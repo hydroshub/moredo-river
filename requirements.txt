@@ -1,0 +1,17 @@
+# requirements.txt — package versions used for MOREDO-River
+#
+# GPU users: the default torch wheel may not match your CUDA/driver. For a
+# CUDA 12.1 build, install torch separately first:
+#   pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+# Training on a large domain (e.g. the Europe example) needs a GPU; small
+# domains and forward runs also run on CPU (--device cpu).
+
+torch==2.5.1
+numpy==2.2.5
+pandas==2.2.3
+xarray==2025.4.0
+netCDF4==1.7.2
+scipy==1.15.2
+matplotlib==3.9.4
+tqdm==4.67.1
+pyshp==2.3.1      # optional: country domains (ROUTING_DOMAIN_COUNTRIES) and map backgrounds
